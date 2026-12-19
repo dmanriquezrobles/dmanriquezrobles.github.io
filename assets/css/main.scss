@@ -36,3 +36,51 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Personal academic website */
+:root {
+  --global-base-color: #24496b;
+  --global-link-color: #214f7c;
+  --global-link-color-hover: #123453;
+  --global-link-color-visited: #395e82;
+  --global-masthead-link-color-hover: #214f7c;
+}
+html[data-theme="dark"] {
+  --global-base-color: #a9c4e3;
+  --global-link-color: #a9d2ff;
+  --global-link-color-hover: #e2efff;
+  --global-link-color-visited: #c5cfe4;
+}
+.academic-monogram { display: grid; place-items: center; width: 124px; height: 124px; border-radius: 50%; background: #173b59; color: #fff; font-family: Georgia, serif; font-size: 2.3rem; font-weight: 400; letter-spacing: .02em; }
+.academic-intro { border-top: 3px solid var(--global-base-color); padding-top: 1.1rem; margin-bottom: 2rem; }
+.academic-specialty { font-size: .87rem; text-transform: none; font-weight: 700; color: var(--global-link-color); letter-spacing: .015em; }
+.academic-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin: 1.35rem 0; }
+.academic-button { display: inline-block; padding: .6em .95em; border: 1px solid #24496b; border-radius: 5px; background: #24496b; color: #fff !important; font-size: .85rem; font-weight: 600; text-decoration: none !important; }
+.academic-button:hover, .academic-button:focus { background: #123453; }
+.academic-button-secondary { background: transparent; color: var(--global-link-color) !important; border-color: var(--global-base-color); }
+.academic-button-secondary:hover, .academic-button-secondary:focus { background: var(--global-base-color); color: var(--global-bg-color) !important; }
+.academic-text-link { font-size: .85rem; font-weight: 600; padding: .5em; }
+.academic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin-bottom: 1.7rem; }
+.academic-topic { border: 1px solid var(--global-dark-border-color); border-top: 3px solid var(--global-base-color); padding: 1rem; border-radius: 5px; }
+.academic-topic h3, .academic-projects h3 { font-size: 1rem; line-height: 1.35; margin: 0 0 .4em; }
+.academic-topic p, .academic-projects p { font-size: .89rem; line-height: 1.55; margin: 0; }
+.academic-appointments { display: grid; }
+.academic-appointments > div { padding: .65rem 0; border-bottom: 1px solid var(--global-border-color); }
+.academic-appointments strong, .academic-appointments span { display: block; }
+.academic-appointments span { font-size: .88rem; line-height: 1.5; margin-top: .15rem; }
+.academic-feature { padding: .75rem 0; border-bottom: 1px solid var(--global-border-color); }
+.academic-feature > a { font-weight: 600; font-size: 1rem; text-decoration: none; line-height: 1.4; }
+.academic-feature h3 { margin: 0 0 .25em; }
+.academic-feature p, .academic-meta { font-size: .82rem; line-height: 1.5; margin: .3em 0 0; }
+.academic-projects section { border-bottom: 1px solid var(--global-border-color); padding: 1em 0; }
+.academic-projects .academic-meta { font-size: .78rem; color: var(--global-link-color); margin-bottom: .5rem; }
+.academic-section-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; padding: .6rem 0; border-block: 1px solid var(--global-border-color); }
+.academic-section-nav a { font-size: .85rem; font-weight: 600; }
+.academic-list, .publication-list { padding-left: 1.2rem; }
+.publication-list { list-style: none; padding-left: 0; margin-left: 0; }
+.publication-list > li { border-bottom: 1px solid var(--global-border-color); padding: .7rem 0; line-height: 1.6; font-size: .87rem; }
+.doi-link { font-size: .78rem; font-weight: 700; white-space: nowrap; margin-left: .25rem; }
+.academic-table { width: 100%; font-size: .9rem; }
+.academic-table th:first-child, .academic-table td:first-child { width: 26%; white-space: nowrap; }
+@media (max-width: 700px) { .academic-grid { grid-template-columns: 1fr; } .academic-monogram { width: 58px; height: 58px; font-size: 1.15rem; } }
+@media print { .masthead, .sidebar, .page__footer, .print-only-hide, .page__share { display: none !important; } .archive, .page, .page__inner-wrap { width: 100% !important; max-width: none !important; margin: 0 !important; float: none !important; padding: 0 !important; } body { color: #111; background: white; } }

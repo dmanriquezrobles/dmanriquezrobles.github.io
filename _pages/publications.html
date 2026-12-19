@@ -5,32 +5,80 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<p>Peer-reviewed publications and scholarly books and chapters, organized by publication status and year. Browse my <a href="https://orcid.org/0000-0002-6394-7854">ORCID profile</a> or <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Manriquez-Robles+D%5BAuthor%5D">PubMed records</a> for additional publication information.</p>
+<nav class="academic-section-nav" aria-label="Publication sections"><a href="#journal-articles">Journal articles</a><a href="#books-chapters">Books and chapters</a><a href="#in-press">In press</a></nav>
+<h2 id="journal-articles">Journal articles</h2>
+<h3>2026</h3>
+<ul class="publication-list">
+  <li><strong>Manríquez-Robles, D.</strong>, Olivera, M. P., Aedo, M., Manríquez, J., Henríquez-Valenzuela, F., Parada, H., Alvarado, R., Gaete, J., &amp; Román-Urrestarazu, A. (2026). Beyond treatment gaps: Adolescent depressive and anxiety symptoms, caregiver reports, and diagnostic history in a 14-year cohort. Healthcare, 14(23), Article 4225.</li>
+  <li>Roman-Urrestarazu, A., <strong>Manríquez-Robles, D.</strong>, van Kessel, R., Neufeld, S. A. S., Bowden-Jones, H., Thomas, S., &amp; Fineberg, N. (2026). Digital Syndrome X: An integrative framework for problematic internet use. Behavioral Sciences, 16(12), Article 2414. <a class="doi-link" href="https://doi.org/10.3390/bs16122414">DOI</a></li>
+  <li>Andrades, M., <strong>Manríquez-Robles, D.</strong>, Kilmer, R. P., &amp; Ecker, K. (2026). Psychosocial factors associated with posttraumatic growth and posttraumatic stress outcomes in children and adolescents exposed to collective adverse events: A systematic review. Children, 13(12), Article 1792. <a class="doi-link" href="https://doi.org/10.3390/children13121792">DOI</a></li>
+  <li><strong>Manríquez-Robles, D.</strong>, &amp; Ortiz, M. S. (2026). Psychosocial and structural pathways to metabolic syndrome: A longitudinal study of chronic stress, healthcare mistreatment, and subjective social status. Journal of Health Psychology. Advance online publication. <a class="doi-link" href="https://doi.org/10.1177/13591053261507042">DOI</a></li>
+  <li><strong>Manríquez-Robles, D.</strong>, Ramírez, S., Romo, V., Núñez Gutiérrez, D., García-Huidobro, D., Valenzuela, V., Courtney, D., &amp; Gaete, J. (2026). Psychometric evaluation of the Short Mood and Feelings Questionnaire in Chilean adolescents: Evidence for reliability, validity, and measurement invariance. Child &amp; Youth Care Forum. Advance online publication. <a class="doi-link" href="https://doi.org/10.1007/s10566-026-10001-0">DOI</a></li>
+  <li><strong>Manríquez-Robles, D.</strong>, Aedo, M., Henríquez-Valenzuela, F., &amp; Román-Urrestarazu, A. (2026). Disability-related inequalities in unmet outpatient and rehabilitation care: Contrasting absolute and relative patterns. Healthcare, 14(23), 4132. <a class="doi-link" href="https://doi.org/10.3390/healthcare14234132">DOI</a></li>
+  <li><strong>Manríquez-Robles, D.</strong>, Romo, V., Gaete, J., &amp; Araya, R. (2026). Social and academic fit and substance use in university students: A prospective cohort study. Substance Use: Research and Treatment, 20, Article 29768357261512114. <a class="doi-link" href="https://doi.org/10.1177/29768357261512114">DOI</a></li>
+  <li>Kota, A., <strong>Manríquez-Robles, D.</strong>, &amp; Roman-Urrestarazu, A. (2026). A cost-utility analysis of enhanced cognitive behavior therapy (CBT-E) for management of severe and enduring anorexia nervosa (SE-AN) in the United Kingdom. European Eating Disorders Review, 35(1), 286–296.</li>
+  <li><strong>Manríquez-Robles, D.</strong>, Roa-Castillo, S., Aedo, M., Henríquez-Valenzuela, F., &amp; Alvarado, R. (2026). Multimorbidity profiles and global quality of life: A population-based latent class and structural equation modeling study. Quality of Life Research, 35(11), Article 303. <a class="doi-link" href="https://doi.org/10.1007/s11136-026-04411-9">DOI</a></li>
+  <li>Gaete, J., Ramírez, S., <strong>Manríquez-Robles, D.</strong>, &amp; Godoy, M. I. (2026). Validation of the Substance Use Risk Profile Scale (SURPS) and associated factors among adolescents in Chile. BMC Public Health, 26(1), Article 3765.</li>
+  <li>Peters, K., Jeftić, A., Ballard, T., Zhou, S., Steffens, N. K., Inceoglu, I., Ryan, M. K., Bongiorno, R., Eagly, A., Arriaga, P., Espinosa, A., Aczel, B., Adetula, A., Aglioti, S. M., Akca, E., Akman Direkçi, E., Alizadeh, Z., Alonso-Arbiol, I., Amru, M. F., … Ziołkowski, A. (2026). Think political leader – think he or she? A multi-country test of a gender-fair language intervention to reduce gendered leadership stereotypes. The Leadership Quarterly, 37(6), Article 101991.</li>
+  <li>Carter, A., Zhang, M., Trejo, B. G., Verma, M., Brewer, E. D., Lasher, D., He, J., Villanueva Dominguez, R.-M., Movo, A., Ma, J., Angelino, O., Elliott, H. J., Shyong, C. M., Cogswell, I. E., Abdullah, Aalruz, H., Abageda, M., Abaraogu, U. O., Abbas, Q., … Kyu, H. H. (2026). Global, regional, and national burden of HIV/AIDS, 1990–2023, with burden attributable to intimate partner violence and forecasted impacts of funding cuts through 2030: Results from the Global Burden of Disease Study 2023. The Lancet HIV. Advance online publication.</li>
+  <li><strong>Manríquez-Robles, D.</strong>, Aedo, M., &amp; Roa-Castillo, S. (2026). Oral health impacts and socioeconomic gradients in disability and quality of life: A population-based study. Community Dental Health. Advance online publication.</li>
+  <li>Alonqueo, P., &amp; <strong>Manríquez-Robles, D.</strong> (2026). Structural inequities and public policies in Chilean special education: Mapuche overrepresentation as critical evidence of inequality in special education. Pensamiento Educativo, Revista de Investigación Educacional Latinoamericana, 63(2), 1–9.</li>
+  <li><strong>Manríquez-Robles, D.</strong>, Horvitz-Lennon, M., Cook, B., &amp; Vinet, E. V. (2026). Personality traits and coping strategies associated with treatment adherence in non-communicable chronic diseases: A systematic review. Journal of Health Psychology, 31(8), 2969–2986. <a class="doi-link" href="https://doi.org/10.1177/13591053251392869">DOI</a></li>
+  <li>Buchanan, E., Cuccolo, K., Heyman, T., van Berkel, N., Coles, N., Iyer, A., Peters, K., van ’t Veer, A., Montefinese, M., Maxwell, N., Taylor, J., Valentine, K., Arriaga, P., Barzykowski, K., Boucher, L., Collins, W., Vaidis, D., Aczel, B., Al-Hoorie, A., ... &amp; Lewis, S. (2026). Measuring the semantic priming effect across many languages. Nature Human Behaviour, 10(1), 182–201.</li>
+</ul>
+<h3>2025</h3>
+<ul class="publication-list">
+  <li>Troccoli, G., Baeza-Rivera, M. J., <strong>Manríquez-Robles, D.</strong>, &amp; Salazar-Fernández, C. (2025). Discrimination, satisfaction, and use of public healthcare services by Latin American migrants in southern Chile: A quantitative study. Journal of Immigrant and Minority Health, 28(3), 617–626.</li>
+  <li>Olivera, M. P., Salinas-Oñate, N., &amp; <strong>Manríquez-Robles, D.</strong> (2025). &quot;You're not going to get tested just like that&quot;: A mixed study on the development and validation of a scale to measure cultural beliefs about HIV testing. Revista Iberoamericana de Diagnóstico y Evaluacion-e Avaliacao Psicologica, 4(78), 33–50.</li>
+  <li>Olivera, M., Salinas-Oñate, S., Silva, A., <strong>Manríquez-Robles, D.</strong>, &amp; Neira-Pérez, I. (2025). Gender norms and health risk behaviours: A systematic review in Latin American men. Psykhe, 34, 1–23.</li>
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., <strong>Manríquez-Robles, D.</strong>, Caycho-Rodríguez, T., &amp; Raipán-Gómez, P. (2025). Trust and media: Predicting beliefs COVID-19 conspiracy theories in Latin America. Revista Costarricense de Psicología, 44(2), 1–24. <a class="doi-link" href="https://doi.org/10.22544/rcps.v44i02.15">DOI</a></li>
+</ul>
+<h3>2024</h3>
+<ul class="publication-list">
+  <li>Baeza-Rivera, M. J., Salazar-Fernández, C., <strong>Manríquez-Robles, D.</strong>, &amp; Urzúa, A. (2024). Acculturation stress in South American immigrants: A proposal for evaluation. Journal of Regional Research, 1–20.</li>
+  <li>Baeza-Rivera, M. J., Salinas-Oñate, N., Salazar-Fernández, C., <strong>Manríquez-Robles, D.</strong>, &amp; Ortiz, M. S. (2024). Beliefs about the public and private healthcare system in Chile: Similarities and differences. Revista Cultura, Hombre y Sociedad, 34(2), 580–599.</li>
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., <strong>Manríquez-Robles, D.</strong>, León, C., &amp; Raipán-Gómez, P. (2024). Identifying disadvantaged minority groups in Chile: Who are they and how do we perceive them? Psykhe, 33(2), 1–2.</li>
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., <strong>Manríquez-Robles, D.</strong>, Aedo, M., &amp; Toro, B. (2024). Psychosocial factors associated with adherence to self- care behaviors to prevent COVID-19 in Chile. Psykhe, 33(1), 1–21.</li>
+</ul>
+<h3>2023</h3>
+<ul class="publication-list">
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., Salinas-Oñate, N., &amp; <strong>Manríquez-Robles, D.</strong> (2023). Should we take care of each other? Enhancing COVID-19 protective behaviors, a study in Chile, Mexico, and Colombia. Journal of Pacific Rim Psychology, 17, 1–15.</li>
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., <strong>Manríquez-Robles, D.</strong>, Salinas-Oñate, N., &amp; Sallam, M. (2023). From conspiracy to hesitancy: The longitudinal impact of COVID-19 vaccine conspiracy theories on perceived vaccine effectiveness. Vaccines, 11(7), 1150.</li>
+  <li>Barrera-Herrera, A., Baeza-Rivera, M. J, Salazar-Fernández, C., &amp; <strong>Manríquez-Robles, D.</strong> (2023). Analysis of the Mental and Physical Health Symptomatology Scale in a sample of emerging and migrant adults in Chile. International Journal of Environmental Research and Public Health, 20(6), 4684.</li>
+  <li>Baeza-Rivera, M. J., Salazar-Fernández, C., &amp; <strong>Manríquez-Robles, D.</strong> (2023). Satisfaction of migrant users in Chilean healthcare services: Adaptation of the PSQ-III. Revista Médica de Chile, 151(12), 1567–1575.</li>
+</ul>
+<h3>2022</h3>
+<ul class="publication-list">
+  <li>Baeza-Rivera, M. J., Salazar-Fernández, C., <strong>Manríquez-Robles, D.</strong>, Salinas-Oñate, N., &amp; Smith-Castro, V. (2022). Acculturative stress, social support and mental health: The mediating effect of negative emotions associated with discrimination. International Journal of Environmental Research and Public Health, 19(24), 16522.</li>
+  <li>Salazar-Fernández, C., Baeza-Rivera, M. J., &amp; <strong>Manríquez-Robles, D.</strong> (2022). Beliefs towards vaccines and SARS- CoV-2 vaccine scales: Evidence of its psychometric properties. Revista Médica de Chile, 150(10), 1299–1309.</li>
+  <li><strong>Manríquez-Robles, D.</strong> (2022). Mental health challenges in health care workers during and post SARS-CoV-2 pandemic. Revista Chilena de Salud Pública, 26(1), 112–113.</li>
+  <li><strong>Manríquez-Robles, D.</strong> (2022). Challenges in coverage, access and quality of mental health care during the SARS-CoV-2 pandemic. Revista Chilena de Salud Pública, 45(2), 257–258.</li>
+  <li><strong>Manríquez-Robles, D.</strong> (2022). Mental health in pandemia and adherence to treatment by diabetes mellitus II. Revista del Instituto de Salud Pública de Chile, 6(1), 1–2.</li>
+</ul>
+<h3>2021</h3>
+<ul class="publication-list">
+  <li>Baeza-Rivera, M. J., Salazar-Fernández, C., Araneda-Leal, L., &amp; <strong>Manríquez-Robles, D.</strong> (2021). Longitudinal evidence of COVID-19 vaccination intention and behavior: Conspiracy beliefs and beliefs about vaccine effectiveness as predictors. Psykhe, 30(2), 1–1.</li>
+  <li>Baeza-Rivera, M. J., Salazar-Fernández, C., Araneda-Leal, L., &amp; <strong>Manríquez-Robles, D.</strong> (2021). To get vaccinated or not? Social psychological factors associated with vaccination intent for COVID-19. Journal of Pacific Rim Psychology, 15, 1–15.</li>
+</ul>
+<h2 id="books-chapters">Books and book chapters</h2>
+<ul class="publication-list">
+  <li>Rehbein, L., &amp; <strong>Manríquez-Robles, D.</strong> (2025). Psychology studies: 25 years of contributions to personal development and well-being. RIL Editores Editorial Iberoamericana.</li>
+  <li><strong>Manríquez-Robles, D.</strong> (2021). The right to mental health in the new constitution: Immediate discussion. In C. Quiroz, &amp; C. Carrasco (Eds.), New Constitution: A Proposal from La Araucanía (pp. 237–245). Ediciones UC Temuco.</li>
+</ul>
+<h2 id="in-press">In press</h2>
+<p>Accepted works listed as in press in my December 2026 academic CV. Publication details may be updated upon formal release.</p>
+<h3>Journal articles</h3>
+<ul class="publication-list">
+  <li>Larrain, B., <strong>Manríquez-Robles, D.</strong>, Venturini, S., van Kessel, R., Achab, S., Corazza, O., Bowden-Jones, H., Ioannidis, K., Barbati, V., Penazzi, G., Demetrovics, Z., Chamberlain, S., Carmi, L., Zohar, J., Rumpf, H., Hall, N., Menchón, J. M., Sales, C., Montag, C., … Román-Urrestarazu, A. (in press). Policy mapping of problematic use of the internet in the European Union. Journal of Behavioral Addictions.</li>
+  <li>Román-Urrestarazu, A., <strong>Manríquez-Robles, D.</strong>, Gatica-Bahamonde, G., Yáñez, C., Massrali, A., Groot, W., Pavlova, M., &amp; Czabanowska, K. (in press). Universal versus targeted Q-CHAT-10 autism screening: Economic evaluation in Chile and England. Journal of Health Economics and Outcomes Research.</li>
+  <li>Global Burden of Disease Team. (in press). The burden of diseases, injuries, and risk factors by state in the USA, 1990–2023: A systematic analysis for the Global Burden of Disease Study 2023. JAMA.</li>
+  <li>Pinzón-Díaz, M. C., <strong>Manríquez-Robles, D.</strong>, Henríquez-Valenzuela, F., &amp; Preciado-Chacón, L. D. (in press). Beyond the audiogram: Precision hearing rehabilitation as a decision problem in later life. Audiology Research.</li>
+  <li><strong>Manríquez-Robles, D.</strong>, Martinez, A., Cuauro Cuauro, S., Payan, T., Perez, K., Ali, S., Brown, E., CaDavid, A., Davidson, C., Fonseca, R., Lopez-Compean, G., Martinez, I., McCarty, D., Poon, G., Powell, T., Sampson, M., Shields, L., Witte, R., Lakshmanan, P., &amp; Garcini, L. M. (in press). Food insecurity as a social determinant of maternal mental health and quality of life in the United States: Does immigration play a role? World Food Policy.</li>
+</ul>
+<h3>Book chapters</h3>
+<ul class="publication-list">
+  <li>Garcini, L., Cuauro, S., Perez, L., <strong>Manríquez-Robles, D.</strong>, &amp; González-Uribe, C. (in press). Innovations in immigrant health research: Science, practice, and policy. En A. Mercado &amp; A. Venta (Eds.), The psychological science of immigration and immigrant health. American Psychological Association.</li>
+  <li>Garcini, L. M., <strong>Manríquez-Robles, D.</strong>, Barrita, A., &amp; Galvan, T. Latine health in context: Structural inequities, migration, and access to care. (in press). In I. López, J. Mena, &amp; E. Torres-Rivera (Eds.), The Cambridge Handbook of Latine Psychology. Cambridge University Press.</li>
+  <li>Garcini, L. M., <strong>Manríquez-Robles, D.</strong>, Cuauro, S., Perez, K., Ballard, H. K., &amp; CaDavid, A. (in press). Pathways to care: Advancing healthcare access across Latino Communities. In A. Venta, &amp; A. Mercado (Eds.), Handbook of Latino family mental health and well-being in the United States. Springer.</li>
+</ul>
